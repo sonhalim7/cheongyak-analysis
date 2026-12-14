@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+# 수집 원본 CSV와 파생 사본은 올리지 않는다(README 참조)
+collect/**/data_*.csv
+analysis/**/data_*.csv
+boundary/raw/
+fetch_log_*.txt
